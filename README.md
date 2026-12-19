@@ -37,6 +37,15 @@ Install and configure the `desktop-control` MCP server from this repo for me (Wi
 4. Tell me when it's ready so I can reload/restart the MCP.
 ```
 
+### Recommended Helper per Agent
+
+| Agent | Best Way to Install / Manage MCP |
+| --- | --- |
+| **Antigravity** | Run with **`/mcp-app-development`** (built-in skill) |
+| **Claude Code** | `claude mcp add` (use `/mcp` in session to verify) |
+| **OpenAI Codex** | `codex mcp add` (use `/mcp` in session to verify) |
+| **Cursor** | **Settings → Tools & MCP → + Add New MCP Server** (`~/.cursor/mcp.json`) |
+
 ## Requirements
 
 - Windows (uses `pygetwindow` for window management)
