@@ -11,6 +11,8 @@ Inspired by **OpenAI Skydive** and **Freefall**, designed specifically to reduce
 3. **Act fast:** The agent uses your **mouse** (click, move, drag, scroll), **keyboard** (type, paste, hotkeys), or **window controls** (`focus_window`, `list_windows`), preferring shortcuts and composite actions like `click_and_paste` to save turns.
 4. **Verify in one call:** Setting `screenshot_after=True` returns an updated screenshot right after the action—cutting extra round-trips.
 
+> **Tip:** The fastest way for your agent to find and open any app or file on Windows is pressing the **`Win`** key (`press_hotkey(["win"])`), typing the name, and pressing **`Enter`**. For apps that are *already open*, `list_windows()` returns their titles so you can jump straight to them with `focus_window()`.
+
 ## Features
 
 - **Fast, lightweight screenshots**: JPEG compression (`quality=80`), automatic resizing (`max_width=1280`), and auto-cleanup (`MAX_SCREENSHOTS=50`).
