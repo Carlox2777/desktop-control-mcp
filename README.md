@@ -6,7 +6,7 @@ Inspired by **OpenAI Skydive** and **Freefall**, designed specifically to reduce
 
 ## How It Works
 
-1. **You ask (by text or voice):** Tell your AI agent what you want done on your PC (works great with voice mode/dictation in clients that support MCP).
+1. **You ask (by text or voice):** Tell your AI agent what you want done on your PC — **compatible with voice mode**, so you can speak instructions while it works without closing or switching away from the window your agent is using.
 2. **See the screen:** The agent captures a lightweight JPEG screenshot (optionally with a `0–1000` coordinate grid via `screenshot_with_grid`).
 3. **Act fast:** The agent uses your **mouse** (click, move, drag, scroll), **keyboard** (type, paste, hotkeys), or **window controls** (`focus_window`, `list_windows`), preferring shortcuts and composite actions like `click_and_paste` to save turns.
 4. **Verify in one call:** Setting `screenshot_after=True` returns an updated screenshot right after the action—cutting extra round-trips.
