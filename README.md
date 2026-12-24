@@ -15,7 +15,7 @@ Inspired by **OpenAI Skydive** and **Freefall**, designed specifically to reduce
 >
 > **Speed Tip:** In long chats with many screenshots, ask your agent to delegate visual UI tasks to a **fresh sub-agent** (clean context) so it doesn't reprocess old screenshots on every turn.
 >
-> **Playbook Tip (Zero-Screenshot Repeatable Workflows):** Have your agent keep a local `.md` playbook file where it writes down everything it learns — keyboard shortcuts, exact coordinates for repetitive buttons, popups to close/dismiss, and the final step-by-step order (even if you teach the steps out of order first). Give it tips when you know a faster way. Once saved, the agent can run complex routines **without taking screenshots** and keeps all that knowledge even after resetting its context window.
+> **Playbook Tip (Zero-Screenshot Repeatable Workflows):** Have your agent keep a local `.md` playbook file where it writes down everything it learns — keyboard shortcuts, exact coordinates for repetitive buttons, popups to close/dismiss, and the final step-by-step order (even if you teach the steps out of order first). Give it tips when you know a faster way. Once saved, the agent can run well-known routines with fewer (or even zero) screenshots and keeps all that knowledge even after resetting its context window. **Important:** When unsure about the screen state or working near anything sensitive, the agent should still take a screenshot to verify — the goal is reliability and speed, not blindly skipping checks.
 
 ## Features
 
