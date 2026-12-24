@@ -14,6 +14,8 @@ Inspired by **OpenAI Skydive** and **Freefall**, designed specifically to reduce
 > **Tip:** The fastest way for your agent to find and open any app or file on Windows is pressing the **`Win`** key (`press_hotkey(["win"])`), typing the name, and pressing **`Enter`**. For apps that are *already open*, `list_windows()` returns their titles so you can jump straight to them with `focus_window()`.
 >
 > **Speed Tip:** In long chats with many screenshots, ask your agent to delegate visual UI tasks to a **fresh sub-agent** (clean context) so it doesn't reprocess old screenshots on every turn.
+>
+> **Playbook Tip (Zero-Screenshot Repeatable Workflows):** Have your agent keep a local `.md` playbook file where it writes down everything it learns — keyboard shortcuts, exact coordinates for repetitive buttons, popups to close/dismiss, and the final step-by-step order (even if you teach the steps out of order first). Give it tips when you know a faster way. Once saved, the agent can run complex routines **without taking screenshots** and keeps all that knowledge even after resetting its context window.
 
 ## Features
 
